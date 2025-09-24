@@ -1,0 +1,17 @@
+{
+  "name": "jsontodb",
+  "version": "1.0.0",
+  "description": "Convert large MongoDB JSON files to SQLite database with streaming",
+  "main": "script.js",
+  "scripts": {
+    "start": "node script.js"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.6",
+    "stream-json": "^1.8.0"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
